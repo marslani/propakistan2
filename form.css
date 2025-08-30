@@ -1,0 +1,36 @@
+.form{
+    
+    border: 1px solid rgb(0, 21, 255);
+  border-radius: 5px;
+      width: 300px;              
+      padding: 20px;             
+      margin: 50px auto;        
+      
+   
+    
+    
+      
+}
+
+.form input{
+    padding: 5px;
+    border: 1.5px gray solid;
+    border-radius: 5px;
+    margin-left: 60px;
+    
+}
+
+.form textarea{
+    padding-bottom: 60px;
+    padding-right: 65px;
+    margin-left: 60px;
+    border: 1.5px gray solid;
+    border-radius: 5px;
+}
+
+.form label{
+     margin-left: 60px;
+}
+.form h1{
+    text-align: center;
+}
